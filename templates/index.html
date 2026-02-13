@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой первый сайт</title>
+    <link rel = "stylesheet" href = "../static/style.css" >
+    <style>
+        body{
+        background-color:blue;
+        text-alight; center
+        }
+    </style>
+</head>
+<body>
+    <h1 class="first_text">Сайт для матвея</h1>
+    <img src="{{ url_for('static',filename='allax.jpg') }}">
+    <form method="POST">
+    <input type = "text" name = "user_input" placeholder="напиши что то здесь">
+    <button type = "submit">нажми матвея</button>
+</body>
+</html>
